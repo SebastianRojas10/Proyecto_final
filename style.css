@@ -28,10 +28,9 @@ body {
     padding: 0 20px;
 }
 
-/* Header - Limpiado */
 .header {
     background-color: #fdf6e3;
-    /* Color crema que coincide con el fondo del logo */
+
     padding: 15px 0;
     box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
     position: sticky;
@@ -102,11 +101,10 @@ body {
     font-weight: bold;
 }
 
-/* Hero Section - Espaciado Mejorado */
+
 .hero {
     background-color: var(--secundario);
     padding: 60px 0 100px;
-    /* Reducido para que la caja verde sea menos alta */
     display: flex;
     align-items: center;
 }
@@ -168,10 +166,8 @@ body {
     display: block;
 }
 
-/* Barra de Mensaje - Presentación Premium */
 .mensaje-bar {
     margin-top: 60px;
-    /* Bajado sustancialmente para separarlo de la sección hero */
     position: relative;
     z-index: 10;
     padding-bottom: 40px;
@@ -238,10 +234,9 @@ body {
     line-height: 1.6;
 }
 
-/* Secciones de Contenido */
+
 .seccion-info {
     padding-bottom: 150px;
-    /* Aumentado sustancialmente para separar las tarjetas del footer */
 }
 
 .seccion-principal {
@@ -251,7 +246,6 @@ body {
 .titulo-seccion {
     font-family: 'Crimson Text', serif;
     font-size: 4.2rem;
-    /* Agrandado para mayor impacto */
     text-align: center;
     margin-bottom: 30px;
     font-weight: 700;
@@ -259,7 +253,6 @@ body {
 
 .descripcion-seccion {
     font-size: 1.25rem;
-    /* Agrandado según solicitud */
     text-align: center;
     max-width: 800px;
     margin: 0 auto 60px;
@@ -269,13 +262,12 @@ body {
 
 .pregunta-box {
     background-color: #f1f8e9;
-    /* Verde muy suave */
     padding: 30px;
     border-radius: 20px;
     margin-bottom: 25px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
     border: 1px solid #dcedc8;
-    /* Borde sutil verde */
+
 }
 
 .pregunta-box h3 {
@@ -330,7 +322,6 @@ body {
     text-transform: uppercase;
 }
 
-/* Dropdown Carrito */
 .dropdown-carrito {
     position: absolute;
     top: 60px;
@@ -408,7 +399,6 @@ body {
     text-transform: uppercase;
 }
 
-/* Footer */
 .footer {
     background-color: var(--primario);
     color: var(--blanco);
@@ -457,7 +447,6 @@ body {
 .img-contacto {
     width: 22px;
     height: 22px;
-    /* Eliminamos el filtro que causaba el efecto de cuadrado blanco */
     filter: brightness(2);
     vertical-align: middle;
 }
@@ -472,7 +461,6 @@ body {
     height: 26px;
 }
 
-/* Responsivo */
 @media (max-width: 992px) {
     .hero-grid {
         grid-template-columns: 1fr;
