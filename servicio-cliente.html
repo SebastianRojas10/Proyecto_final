@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio al Cliente - Botanika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor header-flex">
+            <div class="header-izquierda">
+                <div class="logo-container">
+                    <a href="index.html">
+                        <img src="img/botanika.png" alt="Botanika Logo">
+                    </a>
+                </div>
+            </div>
+
+            <nav>
+                <ul class="nav-lista">
+                    <li><a href="index.html" class="nav-link">INICIO</a></li>
+                    <li><a href="productos.html" class="nav-link">NUESTROS PRODUCTOS</a></li>
+                    <li><a href="nosotros.html" class="nav-link">NOSOTROS</a></li>
+                    <li><a href="contactos.html" class="nav-link">CONTÁCTANOS</a></li>
+                </ul>
+            </nav>
+
+            <div class="iconos-header">
+                <div class="carrito-contenedor">
+                    <button class="btn-icono" id="btn-carrito">
+                        <img src="img/carritocompras.png" alt="Carrito" class="icono-img">
+                        <span id="contador-carrito" class="contador">0</span>
+                    </button>
+                    <div id="dropdown-carrito" class="dropdown-carrito oculto">
+                        <h3>Tu Carrito</h3>
+                        <ul id="lista-carrito"></ul>
+                        <div class="total-carrito">
+                            <strong>Total: S/ <span id="total-precio">0.00</span></strong>
+                        </div>
+                        <a href="pagos.html" class="btn-pagar">IR A PAGAR</a>
+                    </div>
+                </div>
+                <a href="#" class="btn-icono"><img src="img/usuariologo.png" alt="Usuario" class="icono-img"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="seccion-info">
+        <div class="contenedor">
+            <h1 class="titulo-seccion">Servicio al Cliente</h1>
+
+            <div id="faq" style="margin-bottom: 60px;">
+                <h2 style="margin-bottom: 30px;">Preguntas Frecuentes</h2>
+
+                <div class="pregunta-box">
+                    <h3>¿Cómo realizo un pedido?</h3>
+                    <p>Selecciona tus productos favoritos, agrégalos al carrito y sigue el proceso de compra. Según el
+                        <strong>Código de Protección y Defensa del Consumidor (Ley N° 29571)</strong>, garantizamos
+                        transparencia en los precios y características de cada producto antes de finalizar tu pago.
+                    </p>
+                </div>
+
+                <div class="pregunta-box">
+                    <h3>¿Cuáles son los tiempos de entrega y políticas de devolución?</h3>
+                    <p>Realizamos envíos dentro de las 24 a 48 horas en Lima Metropolitana. De acuerdo a la normativa
+                        peruana, tienes derecho a solicitar la atención de reclamos o consultas a través de nuestros
+                        canales de atención. Para cancelaciones, revisa nuestra sección de cambios y devoluciones
+                        alineada a las normas de <strong>Indecopi</strong>.</p>
+                </div>
+            </div>
+
+            <div id="privacidad" style="margin-bottom: 60px;">
+                <h2 style="margin-bottom: 30px;">Políticas de Privacidad</h2>
+                <div class="pregunta-box">
+                    <p>En cumplimiento de la <strong>Ley de Protección de Datos Personales (Ley N° 29733)</strong>, tus
+                        datos están protegidos en nuestro banco de datos. Los utilizamos exclusivamente para el
+                        procesamiento de tus pedidos y comunicaciones autorizadas, garantizando el ejercicio de tus
+                        derechos ARCO (Acceso, Rectificación, Cancelación y Oposición).</p>
+                </div>
+            </div>
+
+            <div id="terminos" style="margin-bottom: 60px;">
+                <h2 style="margin-bottom: 30px;">Términos y Condiciones</h2>
+                <div class="pregunta-box">
+                    <p>Al navegar por Botanika, aceptas nuestras condiciones de servicio. Nos comprometemos a entregar
+                        productos orgánicos de alta calidad cumpliendo con los estándares de seguridad alimentaria y
+                        protección al consumidor vigentes en el Perú.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor footer-grid">
+            <div class="footer-col">
+                <h4>CONTÁCTANOS</h4>
+                <div class="contacto-fila">
+                    <img src="img/telefono.png" alt="Tel" class="img-contacto">
+                    <p>925 188 534</p>
+                </div>
+                <div class="contacto-fila">
+                    <img src="img/correo.png" alt="Mail" class="img-contacto">
+                    <p>hola@botanika.com</p>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4><a href="servicio-cliente.html">SERVICIO AL CLIENTE</a></h4>
+                <ul>
+                    <li><a href="servicio-cliente.html#faq">Preguntas frecuentes</a></li>
+                    <li><a href="servicio-cliente.html#privacidad">Políticas de privacidad</a></li>
+                    <li><a href="servicio-cliente.html#terminos">Términos y condiciones</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>INSTITUCIONAL</h4>
+                <ul>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="mailto:sebastianrc1012@gmail.com">Libro de reclamaciones</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4><a href="pagos.html">MEDIOS DE PAGO</a></h4>
+                <div class="iconos-pagos">
+                    <img src="img/visa.png" alt="Visa">
+                    <img src="img/mastercard.png" alt="Master">
+                    <img src="img/yape.png" alt="Yape">
+                    <img src="img/plin.png" alt="Plin">
+                </div>
+                <p>Tienda 100% Segura</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/carrito.js"></script>
+</body>
+
+</html>

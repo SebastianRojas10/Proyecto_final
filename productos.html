@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Botanika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor header-flex">
+            <div class="header-izquierda">
+                <div class="logo-container">
+                    <a href="index.html">
+                        <img src="img/botanika.png" alt="Botanika Logo">
+                    </a>
+                </div>
+            </div>
+
+            <nav>
+                <ul class="nav-lista">
+                    <li><a href="index.html" class="nav-link">INICIO</a></li>
+                    <li><a href="productos.html" class="nav-link">NUESTROS PRODUCTOS</a></li>
+                    <li><a href="nosotros.html" class="nav-link">NOSOTROS</a></li>
+                    <li><a href="contactos.html" class="nav-link">CONTÁCTANOS</a></li>
+                </ul>
+            </nav>
+
+            <div class="iconos-header">
+                <div class="carrito-contenedor">
+                    <button class="btn-icono" id="btn-carrito">
+                        <img src="img/carritocompras.png" alt="Carrito" class="icono-img">
+                        <span id="contador-carrito" class="contador">0</span>
+                    </button>
+                    <div id="dropdown-carrito" class="dropdown-carrito oculto">
+                        <h3>Tu Carrito</h3>
+                        <ul id="lista-carrito"></ul>
+                        <div class="total-carrito">
+                            <strong>Total: S/ <span id="total-precio">0.00</span></strong>
+                        </div>
+                        <a href="pagos.html" class="btn-pagar">IR A PAGAR</a>
+                    </div>
+                </div>
+                <a href="#" class="btn-icono"><img src="img/usuariologo.png" alt="Usuario" class="icono-img"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="seccion-productos">
+        <div class="contenedor">
+            <h1 class="titulo-seccion">Nuestros Productos</h1>
+
+            <div class="grid-productos">
+                <!-- 1 -->
+                <div class="card-producto">
+                    <img src="productos/aceite_oliva.png" alt="Aceite">
+                    <h3>Aceite de Oliva 250ml</h3>
+                    <p class="precio">S/ 36.00</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Aceite de Oliva 250ml', 36.00)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 2 -->
+                <div class="card-producto">
+                    <img src="productos/aceite_coco.png" alt="Aceite">
+                    <h3>Aceite de Coco 335ml</h3>
+                    <p class="precio">S/ 32.00</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Aceite de Coco 335ml', 32.00)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 3 -->
+                <div class="card-producto">
+                    <img src="productos/arroz_integral.png" alt="Arroz">
+                    <h3>Arroz Integral 1kg</h3>
+                    <p class="precio">S/ 15.00</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Arroz Integral 1kg', 15.00)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 4 -->
+                <div class="card-producto">
+                    <img src="productos/fideos.png" alt="Fideos">
+                    <h3>Fideos sin Gluten 400gr</h3>
+                    <p class="precio">S/ 22.90</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Fideos sin Gluten 400gr', 22.90)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 5 -->
+                <div class="card-producto">
+                    <img src="productos/fideos_integral.png" alt="Fideos">
+                    <h3>Fideos Integral 250 gr</h3>
+                    <p class="precio">S/ 6.90</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Fideos Integral 250 gr', 6.90)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 6 -->
+                <div class="card-producto">
+                    <img src="productos/polen.png" alt="Polen">
+                    <h3>Polen de 125 gr</h3>
+                    <p class="precio">S/ 20.90</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Polen de 125 gr', 20.90)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 7 -->
+                <div class="card-producto">
+                    <img src="productos/algarrobina.png" alt="Algarrobina">
+                    <h3>Algarrobina de 55 gr</h3>
+                    <p class="precio">S/ 20.00</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Algarrobina de 55 gr', 20.00)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 8 -->
+                <div class="card-producto">
+                    <img src="productos/miel.png" alt="Miel">
+                    <h3>Miel de Abeja 1.1 KG</h3>
+                    <p class="precio">S/ 46.00</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Miel de Abeja 1.1 KG', 46.00)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 9 -->
+                <div class="card-producto">
+                    <img src="productos/emoliente.png" alt="Emoliente">
+                    <h3>Emoliente de 150 gr</h3>
+                    <p class="precio">S/ 10.90</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Emoliente de 150 gr', 10.90)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 10 -->
+                <div class="card-producto">
+                    <img src="productos/hierba_luisa.png" alt="Hierba">
+                    <h3>Hierba Luisa de 75 gr</h3>
+                    <p class="precio">S/ 9.90</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Hierba Luisa de 75 gr', 9.90)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 11 -->
+                <div class="card-producto">
+                    <img src="productos/manzanilla.png" alt="Manzanilla">
+                    <h3>Manzanilla de 75 gr</h3>
+                    <p class="precio">S/ 9.90</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Manzanilla de 75 gr', 9.90)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+                <!-- 12 -->
+                <div class="card-producto">
+                    <img src="productos/vinagre_manzana.png" alt="Vinagre">
+                    <h3>Vinagre de Manzana 500ml</h3>
+                    <p class="precio">S/ 18.00</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Vinagre de Manzana 500ml', 18.00)">AGREGAR AL
+                        CARRITO</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor footer-grid">
+            <div class="footer-col">
+                <h4>CONTÁCTANOS</h4>
+                <div class="contacto-fila">
+                    <img src="img/telefono.png" alt="Tel" class="img-contacto">
+                    <p>925 188 534</p>
+                </div>
+                <div class="contacto-fila">
+                    <img src="img/correo.png" alt="Mail" class="img-contacto">
+                    <p>hola@botanika.com</p>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4><a href="servicio-cliente.html">SERVICIO AL CLIENTE</a></h4>
+                <ul>
+                    <li><a href="servicio-cliente.html#faq">Preguntas frecuentes</a></li>
+                    <li><a href="servicio-cliente.html#privacidad">Políticas de privacidad</a></li>
+                    <li><a href="servicio-cliente.html#terminos">Términos y condiciones</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>INSTITUCIONAL</h4>
+                <ul>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="mailto:sebastianrc1012@gmail.com">Libro de reclamaciones</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4><a href="pagos.html">MEDIOS DE PAGO</a></h4>
+                <div class="iconos-pagos">
+                    <img src="img/visa.png" alt="Visa">
+                    <img src="img/mastercard.png" alt="Master">
+                    <img src="img/yape.png" alt="Yape">
+                    <img src="img/plin.png" alt="Plin">
+                </div>
+                <p>🔒 Tienda 100% Segura</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/carrito.js"></script>
+</body>
+
+</html>
